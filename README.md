@@ -39,4 +39,5 @@ A console-based C++ program that reads three validated marks (0–100), computes
 
 ## Author
 - Name: Yashvardhan Nagar
-- GitHub: https://github.com/Yashvardhan-nagar/Grade-Calculator-CPP
+- GitHub: https://github.com/Yashvardhan-nagar/ThreeGradeCalculator
+  
